@@ -1,0 +1,18 @@
+.wrap { display: flex; flex-direction: column; gap: 12px; }
+.title { font-size: 0.95rem; font-weight: 700; color: var(--dark); }
+.row { display: flex; gap: 10px; flex-wrap: wrap; }
+
+.btn {
+  width: 56px;
+  height: 56px;
+  border: 2px solid var(--border);
+  border-radius: 12px;
+  background: white;
+  font-size: 1rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.18s;
+  color: var(--text);
+}
+.btn:hover { border-color: var(--gold); box-shadow: var(--shadow-sm); }
+.active { border-color: var(--gold); background: var(--dark); color: white; box-shadow: 0 4px 12px rgba(16,12,6,0.3); }
